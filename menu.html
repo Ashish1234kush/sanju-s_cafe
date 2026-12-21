@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Order Online - Sanju's Cafe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <img src="‪C:\Users\CL\OneDrive\Desktop\sonu\logo.jpeg" width="90">
+    <h1>Sanju's Cafe</h1>
+    <p>Good Food, Good Mood!</p>
+</header>
+
+<nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="menu.html">Our Menu</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<section class="order-section">
+
+    <h2>Our Menu</h2>
+    <p>Select your favourite food and place your order!</p>
+
+    <h3>Dumplings / Momos</h3>
+
+    <div class="food-list">
+
+        <div class="food-item">
+            <h4>Steamed Veg Momos</h4>
+            <p>6 Pieces - ₹30</p>
+            <button onclick="addItem('Steamed Veg Momos',30)">Add to Cart</button>
+        </div>
+
+        <div class="food-item">
+            <h4>Fried Veg Momos</h4>
+            <p>6 Pieces - ₹40</p>
+            <button onclick="addItem('Fried Veg Momos',40)">Add to Cart</button>
+        </div>
+
+        <div class="food-item">
+            <h4>Paneer Momos</h4>
+            <p>6 Pieces - ₹50</p>
+            <button onclick="addItem('Paneer Momos',50)">Add to Cart</button>
+        </div>
+
+        <div class="food-item">
+            <h4>Fried Paneer Momos</h4>
+            <p>6 Pieces - ₹70</p>
+            <button onclick="addItem('Fried Paneer Momos',70)">Add to Cart</button>
+        </div>
+
+        <div class="food-item">
+            <h4>Steamed Soyabean Momos</h4>
+            <p>6 Pieces - ₹25</p>
+            <button onclick="addItem('Steamed Soyabean Momos',25)">Add to Cart</button>
+        </div>
+
+        <div class="food-item">
+            <h4>Fried Soyabean Momos</h4>
+            <p>6 Pieces - ₹40</p>
+            <button onclick="addItem('Fried Soyabean Momos',40)">Add to Cart</button>
+        </div>
+
+        <div class="food-item">
+            <h4>Crispy Fried Momos</h4>
+            <p>6 Pieces - ₹80</p>
+            <button onclick="addItem('Crispy Fried Momos',80)">Add to Cart</button>
+        </div>
+
+    </div>
+
+    <h3>Maggi Corner</h3>
+
+    <div class="food-list">
+
+        <div class="food-item">
+            <h4>Plain Maggi</h4>
+            <p>₹30</p>
+            <button onclick="addItem('Plain Maggi',30)">Add to Cart</button>
+        </div>
+
+        <div class="food-item">
+            <h4>Garlic Mix Maggi</h4>
+            <p>₹40</p>
+            <button onclick="addItem('Garlic Mix Maggi',40)">Add to Cart</button>
+        </div>
+
+        <div class="food-item">
+            <h4>Veggie Maggi</h4>
+            <p>₹50</p>
+            <button onclick="addItem('Veggie Maggi',50)">Add to Cart</button>
+        </div>
+
+        <div class="food-item">
+            <h4>Cheese Corn Maggi</h4>
+            <p>₹100</p>
+            <button onclick="addItem('Cheese Corn Maggi',100)">Add to Cart</button>
+        </div>
+
+        <div class="food-item">
+            <h4>Schezwan Maggi</h4>
+            <p>₹80</p>
+            <button onclick="addItem('Schezwan Maggi',80)">Add to Cart</button>
+        </div>
+
+    </div>
+
+    <h3>Snacks & Fast Food</h3>
+
+    <div class="food-list">
+
+        <div class="food-item">
+            <h4>Veggie Grilled Sandwich</h4>
+            <p>₹60 / ₹110</p>
+            <button onclick="addItem('Veggie Grilled Sandwich',60)">Add ₹60</button>
+            <button onclick="addItem('Veggie Grilled Sandwich',110)">Add ₹110</button>
+        </div>
+
+        <div class="food-item">
+            <h4>Paneer Sandwich</h4>
+            <p>₹80 / ₹150</p>
+            <button onclick="addItem('Paneer Sandwich',80)">Add ₹80</button>
+            <button onclick="addItem('Paneer Sandwich',150)">Add ₹150</button>
+        </div>
+
+        <div class="food-item">
+            <h4>Cheese Sandwich</h4>
+            <p>₹100 / ₹180</p>
+            <button onclick="addItem('Cheese Sandwich',100)">Add ₹100</button>
+            <button onclick="addItem('Cheese Sandwich',180)">Add ₹180</button>
+        </div>
+
+        <div class="food-item">
+            <h4>French Fries</h4>
+            <p>₹40</p>
+            <button onclick="addItem('French Fries',40)">Add to Cart</button>
+        </div>
+
+        <div class="food-item">
+            <h4>Peri Peri French Fries</h4>
+            <p>₹60</p>
+            <button onclick="addItem('Peri Peri French Fries',60)">Add to Cart</button>
+        </div>
+
+        <div class="food-item">
+            <h4>Aloo Tikki Burger</h4>
+            <p>₹60</p>
+            <button onclick="addItem('Aloo Tikki Burger',60)">Add to Cart</button>
+        </div>
+
+        <div class="food-item">
+            <h4>Cheese Burger</h4>
+            <p>₹80</p>
+            <button onclick="addItem('Cheese Burger',80)">Add to Cart</button>
+        </div>
+
+        <div class="food-item">
+            <h4>Chilli Potato</h4>
+            <p>₹50 / ₹80</p>
+            <button onclick="addItem('Chilli Potato',50)">Add ₹50</button>
+            <button onclick="addItem('Chilli Potato',80)">Add ₹80</button>
+        </div>
+
+        <div class="food-item">
+            <h4>Hot Coffee</h4>
+            <p>₹25</p>
+            <button onclick="addItem('Hot Coffee',25)">Add to Cart</button>
+        </div>
+
+        <div class="food-item">
+            <h4>Chai</h4>
+            <p>₹12</p>
+            <button onclick="addItem('Chai',12)">Add to Cart</button>
+        </div>
+
+        <div class="food-item">
+            <h4>Bun Makkhan</h4>
+            <p>₹30</p>
+            <button onclick="addItem('Bun Makkhan',30)">Add to Cart</button>
+        </div>
+
+        <div class="food-item">
+            <h4>Custard Pudding</h4>
+            <p>₹40</p>
+            <button onclick="addItem('Custard Pudding',40)">Add to Cart</button>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="cart-section">
+
+    <h2>🛒 Your Cart</h2>
+
+    <div id="cart-items">
+        Your cart is empty.
+    </div>
+
+    <h3>Total: ₹<span id="total">0</span></h3>
+
+    <input type="text" id="customerName"
+    placeholder="Enter Your Name">
+
+    <button class="order-btn" onclick="placeOrder()">
+        Place Order on WhatsApp
+    </button>
+
+<div id="payment-section"  style="display:none;text-align:center; padding:25px;">
+<h2>Scan & Pay</h2>
+<p>Your Order Total:₹<span id="payment-amount">0</span></p>
+<div id="qrcode"></div>
+<p>Scan this QR code using any UPI app.</p>
+<button onclick="sendOrderWhatsApp()" class="order-btn">
+Send Order on WhatsApp</button>
+</div>
+
+
+</section>
+
+<footer class="footer">
+    <p>© 2026 Sanju's Cafe | All Rights Reserved</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js">
+</script>
+<script src="script.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>

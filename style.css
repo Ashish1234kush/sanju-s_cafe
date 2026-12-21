@@ -1,0 +1,621 @@
+body{
+font-family:Arial,sans-serif;
+backgroud-color:#f5f0e6;
+margin:0;
+}
+
+/*header*/
+.header{
+background-color:#263b55;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+.navbar{
+background-color:#263b55;
+}
+
+.navbar a{
+color:white;
+}
+
+
+.navbar a:hover{
+background-color:#d6ad55;
+color:black;
+}
+
+/*hero section*/
+.hero{
+background:radial-gradient(circle at top left,#496b60,transparent 45%),linear-gradient(#135deg,
+#142c3e,#263b55,#173c32);
+height:250px;
+background-size:cover;
+background-position:center;
+color:white;
+text-align:center;
+padding-top:100px;
+}
+
+/*explore button*/
+.explore-btn{
+background-color:#d6ad55;
+color:#263b55;
+border-radius:5px;
+padding:12px 25px;
+font-weight:bold;
+}
+
+/*about section*/
+.about-section{
+padding:40px;
+background-color:#f5f0e6;
+}
+
+/*footer*/
+.footer{
+background-color:#494448;
+color:white;
+padding:15px;
+margin-top:30px;
+}
+
+.special-section{
+text-align:center;
+padding:40px 20px;
+background-color:#f5f0e6;
+}
+
+.special-grid{
+display:grid;
+grid-trmplate-columns:repeat(3,1fr);
+gap:20px;
+max-width:1000px;
+margin:auto;
+}
+
+.special-card{
+background-color:#d2b48c;
+padding:25px;
+border-radius:10px;
+box-shadow:0 3px 10px rgba(0,0,0,0.15);
+border:5px solid #d6ad55;
+}
+
+.special-card h3{
+color:#174d35;
+
+}
+
+.special-card p{
+color:#555;
+}
+
+
+.logo{
+width:90px;
+height:90px;
+object-fit:contain;
+display:block;
+margin:auto;
+}
+
+/*about us page*/
+.about-section{
+background-color:#f5f0e6;
+color:#494448;
+text-align:center;
+}
+
+.about-section h2{
+color:#174d35;
+}
+
+.about-section p{
+font-size:18px;
+line-height:1.8;
+}
+
+.mission{
+background-color:#174d35;
+color:white;
+text-align:center;
+}
+
+.mission h2{
+color:#d6ad55;
+}
+
+.footer{
+background-color:3263b55;
+color:white;
+}
+
+
+
+
+/* Menu Section */
+
+.menu-section {
+    background-color: #f5ebdd;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.menu-section h2 {
+    color: #263b55;
+    font-size: 32px;
+}
+
+.menu-subtitle {
+    color: #526b55;
+    margin-bottom: 35px;
+}
+
+.menu-category {
+    background-color: white;
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 20px;
+    border-radius: 10px;
+    border-top: 5px solid #d6ad55;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.menu-category h3 {
+    background-color: #173c32;
+    color: #d6ad55;
+    padding: 12px;
+    border-radius: 5px;
+}
+
+.menu-category table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.menu-category th {
+    background-color: #263b55;
+    color: white;
+    padding: 12px;
+}
+
+.menu-category td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    color: #263b55;
+}
+
+.menu-category tr:hover {
+    background-color: #f5ebdd;
+}
+
+
+.food-img{
+width:220px;
+height:150px;
+object-fit:cover;
+border-radius:10px;
+margin:15px;
+border:3px solid #d6ad55;
+box-shadow:0 4px 10px  rgba(0,0,0,0.15);
+}
+
+/* Contact Page */
+
+.contact-heading {
+    background-color: #263B55;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+.contact-heading h2 {
+    color: #D6AD55;
+    font-size: 32px;
+}
+
+.contact-container {
+    background-color: #F5F0E6;
+    padding: 40px 20px;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.contact-info,
+.contact-form {
+    background-color: white;
+    padding: 25px;
+    width: 400px;
+    border-radius: 10px;
+    border-top: 5px solid #D6AD55;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+}
+
+.contact-info h3,
+.contact-form h3 {
+    color: #174D35;
+}
+
+.contact-info p {
+    color: #494448;
+    line-height: 2;
+}
+
+.contact-form label {
+    display: block;
+    margin-top: 12px;
+    color: #263B55;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #D6AD55;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+.contact-form button {
+    background-color: #174D35;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #D6AD55;
+    color: #263B55;
+}
+
+
+.whatsapp-btn{
+display:inline-block;
+background-color:#25d366;
+color:white;
+padding:12px 22px;
+text-decoration:none;
+border-radius:8px;
+font-weight:bold;
+margin-top:10px;
+}
+
+
+.whatsapp-btn:hover{
+background-color:#174d35;
+}
+
+/*menu*/
+.order-section {
+    background-color: #F5F0E6;
+    padding: 30px;
+    text-align: center;
+}
+
+.order-section h2 {
+    color: #174D35;
+}
+
+.order-section h3 {
+    background-color: #263B55;
+    color: #D6AD55;
+    padding: 12px;
+    margin-top: 30px;
+}
+
+.food-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.food-item {
+    background-color: white;
+    width: 220px;
+    padding: 20px;
+    border-top: 4px solid #D6AD55;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px #aaa;
+}
+
+.food-item h4 {
+    color: #174D35;
+}
+
+.food-item p {
+    color: #494448;
+}
+
+.food-item button {
+    background-color: #174D35;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    margin: 4px;
+    cursor: pointer;
+}
+
+.food-item button:hover {
+    background-color: #D6AD55;
+    color: #263B55;
+}
+
+.cart-section {
+    background-color: #F5F0E6;
+    padding: 30px;
+    text-align: center;
+}
+
+.cart-section h2 {
+    color: #174D35;
+}
+
+#cart-items {
+    margin: 20px auto;
+    max-width: 500px;
+}
+
+#cart-items p {
+    background-color: white;
+    padding: 12px;
+    border-bottom: 1px solid #D6AD55;
+}
+
+.cart-section input {
+    padding: 12px;
+    width: 80%;
+    max-width: 350px;
+    border: 2px solid #D6AD55;
+    border-radius: 5px;
+    margin: 15px;
+}
+
+.order-btn {
+    background-color: #174D35;
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.order-btn:hover {
+    background-color: #D6AD55;
+    color: #263B55;
+}
+
+#payment-section{
+background-color:white;
+max-width:300px;
+margin:25px auto;
+border:2px solid #d6ad55;
+border-radius:12px;
+}
+
+#qrcode{
+display:flex;
+justify-content:center;
+margin:20px;
+}
+
+#qrcode img{
+border:8px solid white;
+}
+
+
+/* ADMIN DASHBOARD */
+
+.admin-body {
+    margin: 0;
+    background-color: #F5F0E6;
+    font-family: Arial, sans-serif;
+}
+
+.admin-header {
+    background-color: #263B55;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.admin-header h1 {
+    color: #D6AD55;
+}
+
+.admin-container {
+    padding: 30px;
+}
+
+.admin-container h2 {
+    color: #174D35;
+    margin-top: 25px;
+}
+
+.dashboard-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.dash-card {
+    background-color: white;
+    border-top: 5px solid #D6AD55;
+    border-radius: 10px;
+    padding: 20px;
+    flex: 1;
+    min-width: 180px;
+    box-shadow: 0 3px 8px #ccc;
+}
+
+.dash-card h3 {
+    color: #263B55;
+}
+
+.dash-card p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #174D35;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-top: 15px;
+}
+
+.admin-table th {
+    background-color: #174D35;
+    color: white;
+}
+
+.admin-table th,
+.admin-table td {
+    padding: 15px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.admin-table tr:hover {
+    background-color: #F5F0E6;
+}
+
+
+
+/* OWNER LOGIN PAGE */
+
+.login-body {
+    background-color: #F5F0E6;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.login-container {
+    background-color: white;
+    width: 320px;
+    padding: 30px;
+    border-radius: 12px;
+    border-top: 6px solid #D6AD55;
+    box-shadow: 0 4px 15px #ccc;
+    text-align: center;
+}
+
+.login-container h1 {
+    color: #263B55;
+}
+
+.login-container h2 {
+    color: #174D35;
+}
+
+.login-container p {
+    color: #494448;
+}
+
+.login-container form {
+    text-align: left;
+}
+
+.login-container label {
+    display: block;
+    margin-top: 18px;
+    color: #263B55;
+    font-weight: bold;
+}
+
+.login-container input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #D6AD55;
+    border-radius: 5px;
+}
+
+.login-container button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 12px;
+    background-color: #174D35;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-container button:hover {
+    background-color: #D6AD55;
+    color: #263B55;
+}
+
+
+
+
+
+.login-box {
+    width: 350px;
+    margin: 80px auto;
+    padding: 30px;
+    background-color: #F5F0E6;
+    border-top: 5px solid #D6AD55;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 12px #999;
+}
+
+.login-box h2 {
+    color: #174D35;
+}
+
+.login-box h3 {
+    color: #263B55;
+}
+
+.login-box label {
+    display: block;
+    text-align: left;
+    margin-top: 15px;
+    color: #263B55;
+}
+
+.login-box input {
+    width: 95%;
+    padding: 10px;
+    margin-top: 8px;
+    border: 1px solid #D6AD55;
+    border-radius: 5px;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #174D35;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+

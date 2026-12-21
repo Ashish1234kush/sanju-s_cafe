@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact Us | Sanju's Cafe</title>
+
+<link rel="stylesheet"
+href="https://www.w3schools.com/w3css/4/w3.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Header -->
+
+<header class="header">
+    <img src="C:\Users\CL\OneDrive\Desktop\sonu\logo.jpeg" class="logo"
+    alt="Sanju's Cafe Logo">
+
+    <h1>Sanju's Cafe</h1>
+    <p>Fresh Food, Happy Moments!</p>
+</header>
+
+<!-- Navigation -->
+
+<div class="w3-bar navbar">
+    <a href="index.html" class="w3-bar-item w3-button">Home</a>
+    <a href="about.html" class="w3-bar-item w3-button">About Us</a>
+    <a href="menu.html" class="w3-bar-item w3-button">Our Menu</a>
+    <a href="contact.html" class="w3-bar-item w3-button">Contact</a>
+</div>
+
+<!-- Contact Heading -->
+
+<section class="contact-heading">
+    <h2>Contact Us</h2>
+    <p>We would love to hear from you!</p>
+</section>
+
+<!-- Contact Details -->
+
+<section class="contact-container">
+
+    <div class="contact-info">
+
+        <h3>Get In Touch</h3>
+
+        <p><b>Address:</b> Prayagraj, Uttar Pradesh</p>
+
+        <p><b>Phone:</b> 9956097053</p>
+
+        <p><b>Email:</b>kushwahaashish566@gmail.com</p>
+
+        <p><b>Opening Hours:</b> 10 AM - 10 PM</p>
+<p><b>WhatsApp:</b></p>
+<a href="https://wa.me/9956097053" target="blank" class="whatsapp-btn">
+Chat on WhatsApp</a>
+    </div>
+
+    <!-- Contact Form -->
+
+    <div class="contact-form">
+
+        <h3>Send Us a Message</h3>
+
+        <form onsubmit="showMessage(event)">
+
+            <label>Your Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Your Email</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Subject</label>
+            <input type="text" placeholder="Enter subject">
+
+            <label>Message</label>
+            <textarea rows="5" placeholder="Write your message" required></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+        <p id="response"></p>
+
+    </div>
+
+</section>
+
+<!-- Footer -->
+
+<footer class="footer w3-center w3-padding-32">
+    <h3>Sanju's Cafe</h3>
+    <p>Good Food, Good Mood!</p>
+    <p>© 2026 All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
